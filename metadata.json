@@ -1,0 +1,6 @@
+{
+  "name": "Gestion Scolaire",
+  "description": "Application de gestion des enseignants et des élèves pour une école.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
